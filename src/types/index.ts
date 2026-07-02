@@ -1,5 +1,6 @@
 export interface Profile {
   name: string;
+  native_name?: string;
   name_pronunciation?: string;
   first_name: string;
   last_name: string;

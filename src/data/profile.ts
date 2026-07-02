@@ -2,6 +2,7 @@ import type { Profile } from '@/types';
 
 export const profile: Profile = {
   name: "Yeliduosi Xiaokaiti",
+  native_name: "叶力多斯·肖开提",
   name_pronunciation: "",
   first_name: "Yeliduosi",
   last_name: "Xiaokaiti",
@@ -25,7 +26,7 @@ export const profile: Profile = {
   google_scholar: undefined,
   resume_url: undefined,
   stats: {
-    publications: "5",
+    publications: "6",
     citations: "6",
     projects: "2"
   },

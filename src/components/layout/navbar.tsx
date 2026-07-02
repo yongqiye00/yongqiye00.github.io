@@ -8,7 +8,7 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useSmoothScroll } from "@/hooks/use-smooth-scroll";
-import { slideDown, slideUp } from "@/lib/animations";
+import { slideUp } from "@/lib/animations";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -56,8 +56,6 @@ const Navbar = () => {
 
   return (
     <motion.nav
-      initial={slideDown.initial}
-      animate={slideDown.animate}
       className={cn(
         "fixed top-0 w-full z-50 transition-all duration-300",
         scrolled

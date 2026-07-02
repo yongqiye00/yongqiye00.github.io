@@ -2,6 +2,40 @@ import type { Publication } from '@/types';
 
 export const publications: Publication[] = [
   {
+    id: "eccv-2026-reflection-free-spikes",
+    title: "340 FPS reflection-free video from spikes modulated by a rapidly rotating polarizer",
+    authors: [
+      { name: "Lishuai Huang" },
+      { name: "Yeliduosi Xiaokaiti", is_highlight: true },
+      { name: "Youwei Lyu" },
+      { name: "Langyue Chang" },
+      { name: "Boxin Shi" },
+      { name: "Shikui Wei" },
+      { name: "Yao Zhao" },
+      { name: "Meng Jian" },
+      { name: "Yashen Wang" },
+      { name: "Yakun Chang" }
+    ],
+    venue: "Proceedings of the European Conference on Computer Vision (ECCV)",
+    year: 2026,
+    type: "conference",
+    doi: "",
+    pdf_url: "",
+    code_url: "",
+    project_url: "",
+    bibtex: `@InProceedings{Huang_2026_ECCV,
+    author    = {Huang, Lishuai and Xiaokaiti, Yeliduosi and Lyu, Youwei and Chang, Langyue and Shi, Boxin and Wei, Shikui and Zhao, Yao and Jian, Meng and Wang, Yashen and Chang, Yakun},
+    title     = {340 FPS Reflection-Free Video from Spikes Modulated by a Rapidly Rotating Polarizer},
+    booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
+    year      = {2026}
+}`,
+    image: "",
+    abstract: "A forthcoming ECCV 2026 paper on reflection-free high-speed video reconstruction from polarizer-modulated spike streams.",
+    tags: ["Spike Camera", "Polarization", "Reflection Removal", "High-speed Video", "Computational Imaging"],
+    featured: true,
+    status: "in-press"
+  },
+  {
     id: "cvpr-2026-SpikeStereo",
     title: "240FPS stereo vision from monocular mixed spikes",
     authors: [

@@ -57,17 +57,17 @@ const Publications = () => {
   }, [selectedType, selectedYear, sortBy]);
 
   return (
-    <section id="publications" className="px-6 sm:px-8 lg:px-10 pt-10 pb-12 bg-white">
-      <div className="max-w-7xl mx-auto">
+    <section id="publications" className="px-6 sm:px-8 lg:px-10 pt-8 pb-12 bg-white">
+      <div className="max-w-6xl mx-auto">
         {/* Simplified Header */}
-        <div className="text-center mb-10">
+        <div className="text-center mb-8">
           <h2 className="text-3xl sm:text-4xl font-serif text-slate-900 mb-3">
             Publications
           </h2>
         </div>
 
         {/* Filters and Sorting */}
-        <div className="flex flex-col lg:flex-row gap-4 items-center justify-between mb-10">
+        <div className="flex flex-col lg:flex-row gap-4 items-center justify-between mb-8">
           {/* Type Filter */}
           <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
             <Button

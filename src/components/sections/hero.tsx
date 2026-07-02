@@ -19,62 +19,46 @@ import { featureConfig } from "@/config/features";
 
 const Hero = () => {
   return (
-    <section id="about" className="bg-gradient-to-br from-slate-50 to-white px-6 sm:px-8 lg:px-10 pt-12 pb-16 lg:pt-16 lg:pb-18 border-b border-slate-200">
+    <section id="about" className="bg-gradient-to-br from-slate-50 to-white px-6 sm:px-8 lg:px-10 pt-8 pb-10 lg:pt-10 lg:pb-12 border-b border-slate-200">
       <motion.div
-        className="max-w-7xl mx-auto"
+        className="max-w-6xl mx-auto"
         initial="hidden"
         animate="show"
         variants={staggerChildren}
       >
         {/* Two Column Layout - 60/40 split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-10 items-center">
           {/* Left Column - Text Content (60%) */}
           <motion.div
-            className="lg:col-span-8 space-y-8"
+            className="lg:col-span-8 space-y-6"
             variants={staggerChildren}
           >
             {/* Name and Title */}
-            <motion.div className="space-y-4" variants={fadeIn}>
+            <motion.div className="space-y-3" variants={fadeIn}>
               <motion.h1
-                className="text-5xl sm:text-6xl lg:text-7xl font-serif font-semibold text-slate-900 leading-tight"
+                className="text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-slate-900 leading-tight"
                 variants={slideUp}
               >
                 {profile.name}
+                {profile.native_name && (
+                  <>
+                    {" "}
+                    <span className="whitespace-nowrap">({profile.native_name})</span>
+                  </>
+                )}
               </motion.h1>
               <motion.h2
-                className="text-2xl sm:text-3xl text-slate-600 font-normal leading-relaxed"
+                className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed"
                 variants={slideUp}
                 transition={{ ...slideUp.transition, delay: 0.1 }}
               >
-                {profile.role}
+                Master's Student · School of Computer Science, Peking University
               </motion.h2>
-              {/* Affiliation metadata */}
-              <motion.div
-                className="text-base text-slate-500"
-                variants={slideUp}
-                transition={{ ...slideUp.transition, delay: 0.15 }}
-              >
-                {profile.organizations.map((org, index) => (
-                  <span key={org.name}>
-                    <a
-                      href={org.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-indigo-500 transition-colors"
-                    >
-                      {org.name}
-                    </a>
-                    {index < profile.organizations.length - 1 && (
-                      <span className="text-slate-300 mx-2">·</span>
-                    )}
-                  </span>
-                ))}
-              </motion.div>
             </motion.div>
 
             {/* Bio */}
             <motion.p
-              className="text-lg text-slate-700 leading-[1.7] max-w-3xl"
+              className="text-base text-slate-700 leading-[1.65] max-w-3xl"
               variants={slideUp}
               transition={{ ...slideUp.transition, delay: 0.2 }}
             >
@@ -218,7 +202,7 @@ const Hero = () => {
           >
             <div className="relative">
               <motion.div
-                className="relative w-[280px] h-[340px] sm:w-[300px] sm:h-[360px]"
+                className="relative w-[240px] h-[300px] sm:w-[260px] sm:h-[320px]"
                 whileHover={hoverLift}
               >
                 <div className="absolute inset-0 bg-white rounded-[20px] shadow-md overflow-hidden border border-slate-200/50">

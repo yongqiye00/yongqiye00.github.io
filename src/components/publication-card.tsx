@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, FileText, Github, Calendar, FileImage, BookOpen, Copy, Check } from "lucide-react";
 import { motion } from "framer-motion";
-import { scrollAnimationProps, hoverLift } from "@/lib/animations";
+import { hoverLift } from "@/lib/animations";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -15,7 +15,7 @@ interface PublicationCardProps {
   featured?: boolean;
 }
 
-const PublicationCard = ({ publication, featured = false, index = 0 }: PublicationCardProps & { index?: number }) => {
+const PublicationCard = ({ publication, featured = false }: PublicationCardProps & { index?: number }) => {
   const [aspectRatio, setAspectRatio] = useState<number | undefined>();
   const [showBibtex, setShowBibtex] = useState(false);
   const [copiedBibtex, setCopiedBibtex] = useState(false);
@@ -62,7 +62,6 @@ const PublicationCard = ({ publication, featured = false, index = 0 }: Publicati
 
   return (
     <motion.div
-      {...scrollAnimationProps(index * 0.1)}
       whileHover={hoverLift}
     >
       <Card
@@ -127,7 +126,7 @@ const PublicationCard = ({ publication, featured = false, index = 0 }: Publicati
           {/* Right Column - Content */}
           <div className="flex-1 min-w-0 flex flex-col">
             {/* Title */}
-            <h3 className="text-2xl font-serif font-semibold text-slate-900 leading-tight mb-3 max-w-[95%]">
+            <h3 className="text-xl font-serif font-semibold text-slate-900 leading-tight mb-3 max-w-[95%]">
               {publication.title}
             </h3>
 

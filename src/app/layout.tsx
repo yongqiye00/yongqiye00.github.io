@@ -18,37 +18,37 @@ const sourceSerif4 = Source_Serif_4({
 
 export const metadata: Metadata = {
   title: {
-    default: "Yeliduosi Xiaokaiti",
-    template: "%s | Yeliduosi Xiaokaiti"
+    default: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
+    template: "%s | Yeliduosi Xiaokaiti（叶力多斯·肖开提）"
   },
   description: "Yeliduosi Xiaokaiti's academic portfolio featuring research in computational imaging, computer vision, event cameras, and spike cameras at Peking University.",
   keywords: ["computer vision", "computational imaging", "event camera", "spike camera", "artificial intelligence", "machine learning", "Peking University", "CVPR", "ICCV", "neuromorphic computing"],
   authors: [{ name: "Yeliduosi Xiaokaiti" }],
-  creator: "Yeliduosi Xiaokaiti",
-  publisher: "Yeliduosi Xiaokaiti",
+  creator: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
+  publisher: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
   metadataBase: new URL("https://yongqiye00.github.io"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Yeliduosi Xiaokaiti",
+    title: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
     description: "Research in computational imaging, computer vision, event-based sensing, and artificial intelligence at Peking University",
     type: "website",
     locale: "en_US",
     url: "https://yongqiye00.github.io",
-    siteName: "Yeliduosi Xiaokaiti",
+    siteName: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Yeliduosi Xiaokaiti",
+        alt: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yeliduosi Xiaokaiti",
+    title: "Yeliduosi Xiaokaiti（叶力多斯·肖开提）",
     description: "Research in computational imaging, computer vision, and event-based sensing",
     site: "@yongqiye00",
     creator: "@yongqiye00",
