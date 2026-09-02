@@ -29,7 +29,7 @@ export const publications: Publication[] = [
     booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
     year      = {2026}
 }`,
-    image: "",
+    image: "/thumbnails/2026/reflection-free-340fps.png",
     abstract: "A forthcoming ECCV 2026 paper on reflection-free high-speed video reconstruction from polarizer-modulated spike streams.",
     tags: ["Spike Camera", "Polarization", "Reflection Removal", "High-speed Video", "Computational Imaging"],
     featured: true,
