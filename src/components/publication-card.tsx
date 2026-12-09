@@ -66,23 +66,23 @@ const PublicationCard = ({ publication, featured = false }: PublicationCardProps
     >
       <Card
         className={`
-          p-6 hover:shadow-md transition-all duration-300 border-slate-200
+          p-4 sm:p-6 hover:shadow-md transition-all duration-300 border-slate-200
           ${featured ? 'ring-2 ring-indigo-50 bg-indigo-50/20' : 'bg-white'}
         `}
       >
-        <div className="flex gap-8">
+        <div className="flex flex-col md:flex-row gap-5 md:gap-8">
           {/* Left Column - Thumbnail */}
-          <div className="flex-shrink-0 flex items-center">
+          <div className="min-w-0 md:flex-shrink-0 flex items-center">
             {hasThumbnail ? (
               thumbnailTarget ? (
                 <Link
                   href={thumbnailTarget}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block group"
+                  className="block w-full md:w-auto group"
                 >
                   <div
-                    className="relative w-[290px] max-h-[200px] rounded-xl overflow-hidden border border-slate-200 bg-slate-50 group-hover:border-slate-300 transition-colors"
+                    className="relative w-full md:w-[290px] max-h-[200px] rounded-xl overflow-hidden border border-slate-200 bg-slate-50 group-hover:border-slate-300 transition-colors"
                     style={aspectRatio ? { aspectRatio } : { aspectRatio: '4/3' }}
                   >
                     <Image
@@ -98,9 +98,9 @@ const PublicationCard = ({ publication, featured = false }: PublicationCardProps
                   </div>
                 </Link>
               ) : (
-                <div className="block">
+                <div className="block w-full md:w-auto">
                   <div
-                    className="relative w-[290px] max-h-[200px] rounded-xl overflow-hidden border border-slate-200 bg-slate-50 transition-colors"
+                    className="relative w-full md:w-[290px] max-h-[200px] rounded-xl overflow-hidden border border-slate-200 bg-slate-50 transition-colors"
                     style={aspectRatio ? { aspectRatio } : { aspectRatio: '4/3' }}
                   >
                     <Image
@@ -117,7 +117,7 @@ const PublicationCard = ({ publication, featured = false }: PublicationCardProps
                 </div>
               )
             ) : (
-              <div className="relative w-[290px] aspect-[4/3] rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center">
+              <div className="relative w-full md:w-[290px] aspect-[4/3] rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center">
                 <FileImage className="h-10 w-10 text-slate-300" />
               </div>
             )}
@@ -126,7 +126,7 @@ const PublicationCard = ({ publication, featured = false }: PublicationCardProps
           {/* Right Column - Content */}
           <div className="flex-1 min-w-0 flex flex-col">
             {/* Title */}
-            <h3 className="text-xl font-serif font-semibold text-slate-900 leading-tight mb-3 max-w-[95%]">
+            <h3 className="text-xl font-serif font-semibold text-slate-900 leading-tight mb-3 md:max-w-[95%]">
               {publication.title}
             </h3>
 
@@ -148,6 +148,10 @@ const PublicationCard = ({ publication, featured = false }: PublicationCardProps
                 </span>
               ))}
             </div>
+
+            {publication.authors.some((author) => author.equal_contribution) && (
+              <p className="text-xs text-slate-500 mb-3"># Equal contribution</p>
+            )}
 
             {/* Venue and Year */}
             <div className="flex flex-wrap items-center gap-3 text-sm mb-1">

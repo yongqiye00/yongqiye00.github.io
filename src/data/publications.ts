@@ -20,7 +20,7 @@ export const publications: Publication[] = [
     year: 2026,
     type: "conference",
     doi: "",
-    pdf_url: "",
+    pdf_url: "https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/ECCV26_SpikeRR.pdf",
     code_url: "",
     project_url: "",
     bibtex: `@InProceedings{Huang_2026_ECCV,

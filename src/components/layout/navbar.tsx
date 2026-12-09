@@ -30,8 +30,6 @@ const Navbar = () => {
   const navItems = [
     { label: "About", href: "#about" },
     { label: "Publications", href: "#publications" },
-    { label: "Projects", href: "#projects" },
-    { label: "CV", href: "#cv" },
   ];
 
   const handleNavClick = (href: string, e: React.MouseEvent) => {

@@ -1,7 +1,7 @@
-import Link from "next/link";
 import { Github, Mail, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { featureConfig } from "@/config/features";
+import { profile } from "@/data/profile";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -80,7 +80,7 @@ const Footer = () => {
                 className="h-9 w-9 border-slate-200"
               >
                 <a
-                  href="https://github.com/yongqiye00"
+                  href={profile.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -95,27 +95,29 @@ const Footer = () => {
                 className="h-9 w-9 border-slate-200"
               >
                 <a
-                  href="mailto:your.email@example.com"
+                  href={`mailto:${profile.email}`}
                   aria-label="Email"
                 >
                   <Mail className="h-4 w-4" />
                 </a>
               </Button>
-              <Button
-                variant="outline"
-                size="icon"
-                asChild
-                className="h-9 w-9 border-slate-200"
-              >
-                <a
-                  href="https://scholar.google.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Google Scholar"
+              {profile.social_links?.scholar && (
+                <Button
+                  variant="outline"
+                  size="icon"
+                  asChild
+                  className="h-9 w-9 border-slate-200"
                 >
-                  <ExternalLink className="h-4 w-4" />
-                </a>
-              </Button>
+                  <a
+                    href={profile.social_links.scholar}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Google Scholar"
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                </Button>
+              )}
             </div>
           </div>
         </div>
